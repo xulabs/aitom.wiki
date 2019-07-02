@@ -1,3 +1,18 @@
+# Layers
+
+The `aitom` is partitioned into the following layers:
+- `tomominer`: Provides general utilities and user interface building blocks
+- `platform`: Defines service injection support and the base services for Code
+- `editor`: The "Monaco" editor is available as a separate downloadable component
+- ~`languages`: For historical reasons, not all languages are implemented as extensions (yet) - as Code evolves we will migrate more languages to towards extensions~
+- `workbench`: Hosts the "Monaco" editor and provides the framework for "viewlets" like the Explorer, Status Bar, or Menu Bar, leveraging [Electron](http://electron.atom.io/) to implement the Code desktop application.
+
+# Target Environments
+
+# Dependency Injection
+
+# File Tree Diagram
+
 
 ```txt
 aitom
@@ -35,7 +50,7 @@ aitom
     │   ├── cython
     │   │   ├── core.cpp
     │   │   ├── core.pyx
-    │   │   ├── wrap_core.cpp
+    │   â   ├── wrap_core.cpp
     │   │   └── wrap_core.hpp
     │   └── src
     │       ├── affine_transform.cpp
@@ -61,7 +76,7 @@ aitom
     │       ├── rotate.cpp
     │       ├── rotate.hpp
     │       ├── segmentation
-    │       │   ├── active_contour
+    │       │   â── active_contour
     │       │   │   ├── BinaryHeap.h
     │       │   │   ├── ac_distance_transform_3d.hpp
     │       │   │   ├── ac_div_AOS_3D_dll.hpp
@@ -127,5 +142,6 @@ aitom
     └── template
         └── search
             └── cluster
-                └── kmeans.py 
+                └── kmeans.py
 ```
+
