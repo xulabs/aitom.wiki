@@ -1,7 +1,12 @@
 # Layers
 
 The `aitom` is partitioned into the following layers:
-- `tomominer`: Provides general utilities and user interface building blocks
+- `tomominer`: Provides core functions.
+- `classify`:
+- `filter`:
+- `io`:
+- `pick`:
+- `examples`： Provides 
 
 # Target Environments
 
