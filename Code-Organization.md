@@ -2,10 +2,6 @@
 
 The `aitom` is partitioned into the following layers:
 - `tomominer`: Provides general utilities and user interface building blocks
-- `platform`: Defines service injection support and the base services for Code
-- `editor`: The "Monaco" editor is available as a separate downloadable component
-- ~`languages`: For historical reasons, not all languages are implemented as extensions (yet) - as Code evolves we will migrate more languages to towards extensions~
-- `workbench`: Hosts the "Monaco" editor and provides the framework for "viewlets" like the Explorer, Status Bar, or Menu Bar, leveraging [Electron](http://electron.atom.io/) to implement the Code desktop application.
 
 # Target Environments
 
