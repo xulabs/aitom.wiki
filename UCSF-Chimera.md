@@ -1,1 +1,1 @@
-Invert intensity
+UCSF Chimera usage tips
